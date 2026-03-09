@@ -25,6 +25,7 @@ import {
 import { usePrintMode } from '~/client/services/use-print-mode';
 import { toastError, toastSuccess, toastWarning } from '~/client/util/toastr';
 import { GroundGlassBar } from '~/components/Navbar/GroundGlassBar';
+import { ExportPageMenuItem } from '~/features/document-export/client/components/ExportPageMenuItem';
 import { usePageBulkExportSelectModalActions } from '~/features/page-bulk-export/client/states/modal';
 import type {
   OnDeletedFunction,
@@ -440,6 +441,7 @@ const GrowiContextualSubNavigation = (
           revisionId={revisionId}
           isLinkSharingDisabled={isLinkSharingDisabled}
         />
+        <ExportPageMenuItem pageId={pageId} />
         {!isReadOnlyUser && (
           <>
             <DropdownItem divider />

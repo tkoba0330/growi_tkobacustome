@@ -182,6 +182,13 @@ module.exports = (crowi, app) => {
     ),
   );
 
+  router.use(
+    '/document-export',
+    require('~/features/document-export/server/routes/apiv3/document-export')(
+      crowi,
+    ),
+  );
+
   router.use('/openai', openaiRouteFactory(crowi));
 
   router.use('/user', userRouteFactory(crowi));
